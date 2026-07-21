@@ -1,5 +1,5 @@
 # Netflix_Azure_Data_Engineering_Project
-# Netflix Data Medallion Architecture on Azure
+
 
 ## 📌 Project Overview
 
