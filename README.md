@@ -335,70 +335,8 @@ DLT simplifies the creation of production-ready pipelines by combining transform
 
 Separating data into Bronze, Silver, and Gold layers improves data traceability, maintainability, quality, and usability.
 
----
 
-## 📂 Suggested Repository Structure
 
-```text
-Netflix-Data-Medallion-Architecture-on-Azure/
-│
-├── adf/
-│   ├── datasets/
-│   ├── linked-services/
-│   ├── pipelines/
-│   └── triggers/
-│
-├── databricks/
-│   ├── 1_bronze_autoloader.py
-│   ├── 2_silver.py
-│   ├── 3_lookup_notebook.py
-│   ├── 4_silver_netflix_titles.py
-│   └── 5_gold_dlt.py
-│
-├── screenshots/
-│   ├── architecture.png
-│   ├── adf-pipeline.png
-│   ├── databricks-job.png
-│   ├── dlt-pipeline.png
-│   └── powerbi-dashboard.png
-│
-├── powerbi/
-│   └── netflix-dashboard.pbix
-│
-├── sample-data/
-│   └── README.md
-│
-├── architecture/
-│   └── pipeline-architecture.png
-│
-└── README.md
-```
-
----
-
-## 🔐 Security Considerations
-
-Sensitive information should not be committed to the GitHub repository.
-
-Avoid uploading:
-
-* Azure subscription IDs
-* Tenant IDs
-* Client secrets
-* Storage-account keys
-* Personal access tokens
-* Databricks access tokens
-* Connection strings
-* Power BI credentials
-
-Environment-specific values should be stored using secure services such as:
-
-* Azure Key Vault
-* Databricks Secret Scopes
-* Azure Managed Identities
-* Databricks Access Connector
-
----
 
 ## ✨ Conclusion
 
